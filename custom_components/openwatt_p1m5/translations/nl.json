@@ -1,0 +1,32 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Verbinden met OpenWatt P1M5",
+        "description": "Voer het IP-adres of de hostnaam van je P1M5-dongle in.",
+        "data": {
+          "host": "Host / IP-adres",
+          "port": "Poort",
+          "poll_interval": "Poll-interval (seconden)"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Kan geen verbinding maken met de P1M5-dongle. Controleer het adres en of deze zich op hetzelfde netwerk bevindt."
+    },
+    "abort": {
+      "already_configured": "Deze P1M5-dongle is al geconfigureerd."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "OpenWatt P1M5 opties",
+        "description": "Pas het pollgedrag aan.",
+        "data": {
+          "poll_interval": "Poll-interval (seconden)"
+        }
+      }
+    }
+  }
+}
