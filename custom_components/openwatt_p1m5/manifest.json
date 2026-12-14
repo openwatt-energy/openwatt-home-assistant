@@ -1,0 +1,14 @@
+{
+  "domain": "openwatt_p1m5",
+  "name": "OpenWatt P1M5",
+  "codeowners": ["@openwatt-energy"],
+  "config_flow": true,
+  "dependencies": [],
+  "documentation": "https://github.com/openwatt-energy/openwatt-home-assistant",
+  "integration_type": "device",
+  "iot_class": "local_polling",
+  "issue_tracker": "https://github.com/openwatt-energy/openwatt-home-assistant/issues",
+  "requirements": [],
+  "zeroconf": ["_openwatt._tcp.local."],
+  "version": "0.1.0"
+}

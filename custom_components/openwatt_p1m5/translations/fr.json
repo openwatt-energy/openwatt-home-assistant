@@ -1,0 +1,32 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Se connecter au OpenWatt P1M5",
+        "description": "Saisissez l'adresse IP ou le nom d'hôte de votre dongle P1M5.",
+        "data": {
+          "host": "Hôte / adresse IP",
+          "port": "Port",
+          "poll_interval": "Intervalle de scrutation (secondes)"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Impossible de se connecter au dongle P1M5. Vérifiez l'adresse et qu'il est bien sur le même réseau."
+    },
+    "abort": {
+      "already_configured": "Ce dongle P1M5 est déjà configuré."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Options OpenWatt P1M5",
+        "description": "Ajustez le comportement de scrutation.",
+        "data": {
+          "poll_interval": "Intervalle de scrutation (secondes)"
+        }
+      }
+    }
+  }
+}
